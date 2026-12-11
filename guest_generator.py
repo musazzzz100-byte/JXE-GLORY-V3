@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """
-JXE BR RANK GLORY — Non-Active & Fast Guest Account Generator
-Integrated from Guest Generator reference for JXE Web System.
-Default: 4 accounts, JXE prefix, Non-Active mode.
+rox BR RANK GLORY — Non-Active & Fast Guest Account Generator
+Integrated from Guest Generator reference for rox Web System.
+Default: 4 accounts, rox prefix, Non-Active mode.
 """
 
 import hmac
@@ -50,7 +50,7 @@ class Config:
     CLIENT_SECRET = "2ee44819e9b4598845141067b281621874d0d5d7af9d8f7e00c1e54715b7d1e3"
     APP_ID = 100067
     RELEASE_VER = "OB55"
-    GAME_VERSION = "1.134.21"
+    GAME_VERSION = "1.132.21"
     GAME_VERSION_CODE = "2019121229"
     GA_SV = "1794926872"
     UNITY_VERSION = "2018.4.12f1"
@@ -68,9 +68,9 @@ class Config:
         "SAC": "es", "LK": "en", "VN": "vi", "BR": "pt", "NA": "en"
     }
 
-    BRAND = "JXE"
-    PASSWORD_PREFIX = "JXE"
-    NICK_PREFIX = "JXE"
+    BRAND = "rox"
+    PASSWORD_PREFIX = "rox"
+    NICK_PREFIX = "rox"
 
 
 # Regional IP pools for authentic MajorLogin registration
@@ -111,18 +111,7 @@ USER_AGENTS = [
 ]
 
 FIELD_22 = bytes.fromhex(
-    "47475245010101006d020000b260ee08e1f86b4c57f9c70f86bba26ed5d1436bcf52e142db3249d905eded757764991ca31a8373cdd26eab"
-    "91b80f3f1f6f262f4f10b895d7b6937ddba30a27197453890e9da49373f736c679b8254e2f8e1623e91084a5fdd5374fe478ff99e010834553fddeb"
-    "0bec4018d142e49df9bb236675b67e852f92a43586f7a7d4d0d7a197a1d4da32714dab4d069ad53214e2c33b3877420a12459738c4c619cbd815fa8"
-    "78bbd104776bb3e1ac7818d5397b04a666ac57f682763ff2df31bc2f846ddc7904f3dce1bda0c4b01f9698e9166f98c84f92640abe3f6317834a42e"
-    "5c12573b46842c1a6ea8fe6ca9c006dca48a2087e1f983dfb5692771e4a0b15b337ad669b1d08b40862b176bace5331b49a767375b1a8469012aa70"
-    "a67b55fe71b72478201d0b3ac7269c064c960361e92ee7ba8a42cc6b582bf9b965fb388fa9172ad44c4b073ac23c02080a6bcd106b691ffdf4c7cf7"
-    "1e42f2063fcf196e9bddc5e85be1fe5048eb1b31b460efbb46d76195eef9904c4cba326f2e17ff51fec17dd965aa06dadd4ab07d6966e4a7c38e8af"
-    "d66dfde56c872bb87516a8f7313c797e4d80e5ad4a5f7afad95c1e0449254adae052e71a3fb98399f93ab30848e0d23252dd45e6fd41bc5fa7303df"
-    "b846a8fd713a0032a0b0ae96dfba1bbe41d20abd8099e2cb7fccc329d25bd153029139ef05d090a5093ea557693c0a8d491395b8a23ca844b3887dd"
-    "5dfc29ac06f4b9be87883a793211b973465e2644c4f5de02b8ab01571401203fc2740423826858cc6da0194c195d27aac4ec4b9d23d506c1501d064"
-    "40aca3fc180926d75d4a004d3dff21eb4ea1e8c86e6c9627248eff953e1d192d5c8efc006a7e512388ef2ebdb72ee3ad42d719f28e8f994e12ebf4c"
-    "79f2ffe3abd7408ccd2236a7b89b2606247a732c10c4"
+    '47475245010101005a020000ec9cca11ccc7b243e22f701fe388001d22366c7e307f43b0677c90707263de4d295b423e78bf7951100c0791cfd8c6f3519a12cbcb320f337dcaddd3ecd2d56663bacc72a5c3ba46b055f434bfc9d0d29aaf184cd76b6f1dbe0de1005e672fb5454f7c84fda754fcf55ab8a0e45965cfb352bcca7b3954484ee9b7a917015c44bcbf728881f88ea631f40be96e9e45152941f31c69a2983b69681aabb965070003ae31d5873dec2c9a98ad35f4f0136b76f618e7da1c66c28983458f127863eb7526af26c19e672e7876f9fb6b28b4832a81eeaf1402e97ca5052c4b5ac59a76cd49b52c0fecaa89623260166300555c8cc01f3dd20f4816f9daea279a65d138d5137ec9d62427201c71990ea5b4c17c8bf383e6ba3a6dc40a98ec91501478c77f52c18d24f18c2f260edc0ec665e95ee187f7bb9f0388c9960668b1e501291f0ccaff0347241a91774c77f1013e1dfb6817e028271829078d02191dca66b5f02fcf4b0ec7caa17b23177f8c56c2d773f6162551762cd5cce9249d5a668ec9d2fb47073834d1ef8b0846be5b8782f7ef0309f6a6306e86762b09700e64dea84c3ef9ba34dec48516719b0ef9f85ca81a507e2286699d2abe223a2162464d0c039b987d68cff135d40798e33baf579a773e4fa3f31532f4ea3f886a2cb1873e8fca8f3d91347a5baffabee7aa19fe915192ab95d80b84b41195b1637a05713c7f445aafb7861333d1ca8276d012be3c75b55108bb9814f333df670d0f0628595b59ffbb8732e514572635189dae2ee1e19027695b39fafe83d7b91ea9ea1f95be96df6fbd46b52b0a7a7861a10ef098e51b28327266848eb5234d9c77239b928c3125a44b7452b28905d0d1ac2e0d3029abfd257c3cf5f3dd574091690a49f0ad3f2e'
 )
 KEYSTREAM = bytes([0x30,0x30,0x30,0x32,0x30,0x31,0x37,0x30,0x30,0x30,0x30,0x30,0x32,0x30,0x31,0x37,0x30,0x30,0x30,0x30,0x30,0x32,0x30,0x31,0x37,0x30,0x30,0x30,0x30,0x30,0x32,0x30])
 
@@ -264,8 +253,8 @@ def _save_device_entry(uid_key: str, device_id: str, client_ip: str, dev_tuple: 
             pass
 
 
-def generate_random_name(prefix: str = "JXE") -> str:
-    clean_pfx = (prefix or "JXE").strip().rstrip("_")
+def generate_random_name(prefix: str = "rox") -> str:
+    clean_pfx = (prefix or "rox").strip().rstrip("_")
     chars = string.ascii_uppercase + string.digits
     suffix = "".join(random.choices(chars, k=5))
     return f"{clean_pfx}_{suffix}"
@@ -356,62 +345,100 @@ _REAL_CLIENT_PROFILE = {
 def build_login_and_data_payloads(
     access_token: str, open_id: str, platform: Any, game_version: str,
     lang_code: str = "en", region: str = "BD", client_ip: Optional[str] = None,
-    device_id: Optional[str] = None, device_profile: Optional[Dict[str, Any]] = None
+    device_id: Optional[str] = None, device_profile: Optional[Dict[str, Any]] = None,
 ) -> Tuple[bytes, bytes]:
-    device_id = device_id or f"Google|{uuid.uuid4()}"
-    plat_str = str(platform)
-    plat_int = int(platform) if str(platform).isdigit() else 4
-    now_str_val = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    """MajorLogin + GetLoginData payloads — fields aligned with working generators (main(2).py)."""
+    reg_upper = str(region or "BD").upper()
+    now_str_val = now_str()
+    plat_str = str(platform) if platform is not None else "1"
+    try:
+        plat_int = int(plat_str)
+    except Exception:
+        plat_int = 1
+    if not client_ip:
+        client_ip = "59.152.5.188"
+    if not device_id:
+        device_id = "Google|9cc73f7a-91f6-40f6-87ec-5b67e597eb8c"
 
-    reg_upper = region.upper()
-    if not client_ip or client_ip == "direct":
-        ip_pool = REGIONAL_IPS.get(reg_upper, REGIONAL_IPS["BD"])
-        client_ip = random.choice(ip_pool)
-
-    major_login = dict(_REAL_CLIENT_PROFILE)
-    area_city, area_state = random.choice(REGIONAL_AREAS.get(reg_upper, REGIONAL_AREAS["BD"]))
-    major_login[90] = area_city
-    major_login[91] = area_state
-    major_login[107] = _VERCFG_SIGN_CACHE.get(reg_upper, DEFAULT_VERCFG_SIGN)
-    if isinstance(device_profile, dict):
-        if device_profile.get("system_software"): major_login[8] = str(device_profile["system_software"])
-        if device_profile.get("gpu_renderer"): major_login[17] = str(device_profile["gpu_renderer"])
-        if device_profile.get("gpu_version"): major_login[18] = str(device_profile["gpu_version"])
-        if device_profile.get("model"): major_login[25] = str(device_profile["model"])
-    major_login.update({
-        3:   now_str_val,
-        4:   "free fire",
-        5:   1 if plat_str in ("1", "4") else plat_int,
-        7:   str(game_version),
-        11:  "WIFI",
-        19:  device_id,
-        20:  client_ip,
-        21:  lang_code,
-        22:  str(open_id),
-        23:  plat_str,
-        26:  reg_upper,
-        29:  str(access_token),
-        30:  1,
-        42:  "WIFI",
-        73:  2,
-        76:  1,
-        78:  3,
-        79:  2,
-        81:  "64",
-        83:  "2019121229",
-        85:  3,
-        86:  "OpenGLES2",
-        87:  4095,
-        88:  plat_int,
-        92:  random.randint(5000, 9000),
-        93:  "android",
-        95:  111207,
-        97:  1,
-        98:  0,
-        99:  plat_str,
-        100: plat_str,
-        102: _FIELD_102_BYTES,
-    })
+    # Exact field set from working main(2).py buildmajorloginpayload (dynamic open_id / token / region / time)
+    major_login = {
+        3: now_str_val,
+        4: "free fire",
+        5: 1,
+        7: str(game_version or "1.132.21"),
+        8: "Android OS 14 / API-34 (UP1A.231005.007/V816.0.15.0.UNQMIXM)",
+        9: "Handheld",
+        10: "Grameenphone",
+        11: "CarrierDataNetwork",
+        12: 1666,
+        13: 750,
+        14: "352",
+        15: "ARM64 FP ASIMD AES | 2400 | 8",
+        16: 5563,
+        17: "Mali-G57 MC2",
+        18: "OpenGL ES 3.2 v1.r32p1-01eac0.0a0b917d9265b4c01be9925306306139",
+        19: device_id,
+        20: client_ip,
+        21: lang_code or "en",
+        22: str(open_id),
+        23: "8",
+        24: "Handheld",
+        25: "Xiaomi 2312DRAABI",
+        26: reg_upper if reg_upper in ("BD", "IND", "ID", "ME", "TH", "VN", "BR", "SG", "PK", "TW", "CIS", "EU", "US", "SAC", "LK") else "ME",
+        29: str(access_token),
+        30: 1,
+        41: "Grameenphone",
+        42: "Cellular",
+        57: "7428b253defc164018c604a1ebbfebdf",
+        60: 109685,
+        61: 58294,
+        62: 797,
+        63: 18000,
+        64: 58818,
+        65: 109685,
+        66: 58818,
+        67: 109685,
+        73: 2,
+        74: "/data/app/~~cqQgpdMykLQEM3odipXatw==/com.dts.freefireth-G6e5yOt1dtuXG5Ambhj18g==/lib/arm64",
+        76: 1,
+        77: "b8e0cd5e295eee42f5860d3c86e483dd|/data/app/~~cqQgpdMykLQEM3odipXatw==/com.dts.freefireth-G6e5yOt1dtuXG5Ambhj18g==/base.apk",
+        78: 3,
+        79: 2,
+        81: "64",
+        83: "2019121229",
+        85: 3,
+        86: "OpenGLES2",
+        87: 4095,
+        88: 8,
+        89: b"FwQVTgUPX1UaUllDDwcWCRBpWAUOUgsvA1snWlBaO1kFYg==",
+        90: "Dhaka",
+        91: "C",
+        92: 8043,
+        93: "android",
+        94: "KqsHT4XbSZhqerDNUhjbS3DxG/4+I62zQU2tZFJN91kBUICAlZ5yujshLKvjlk/KiShfKfis8EeB1PMhFHIodWPncZC4fCHYF3TcTwNj95aWY/S3",
+        95: 111207,
+        96: '{"cur_rate":[60,90,120],"support_etc2":false}',
+        97: 1,
+        98: 1,
+        99: "4",
+        100: "4",
+        102: "GQ]        e",
+        103: 1,
+        104: 45174,
+        105: 1,
+        106: "https://dl-bs.ggpolarbear.com/live/ABHotUpdates/|https://core-bs.ggpolarbear.com/live/ABHotUpdates/|a4332cb1c1a84e51dd77441e4856ed5a",
+        107: "1.9393e7b8e53e8aeb",
+    }
+    # Optional device_profile overrides (keep generator flexibility)
+    if device_profile:
+        if device_profile.get("system_software"):
+            major_login[8] = str(device_profile["system_software"])
+        if device_profile.get("gpu_renderer"):
+            major_login[17] = str(device_profile["gpu_renderer"])
+        if device_profile.get("gpu_version"):
+            major_login[18] = str(device_profile["gpu_version"])
+        if device_profile.get("model"):
+            major_login[25] = str(device_profile["model"])
 
     get_login_data = dict(major_login)
     get_login_data[99] = "0"
@@ -419,11 +446,10 @@ def build_login_and_data_payloads(
 
     cipher1 = AES.new(Config.AES_KEY, AES.MODE_CBC, Config.AES_IV)
     enc_ml = cipher1.encrypt(pad(create_proto(major_login), AES.block_size))
-
     cipher2 = AES.new(Config.AES_KEY, AES.MODE_CBC, Config.AES_IV)
     enc_ld = cipher2.encrypt(pad(create_proto(get_login_data), AES.block_size))
-
     return enc_ml, enc_ld
+
 
 
 class GarenaClient:
@@ -529,12 +555,12 @@ class GarenaClient:
             time.sleep(0.3 * (att + 1))
         return None
 
-    def major_register(self, release_v: str, access_token: str, open_id: str, name: str, game_version: str, login_url: str, lang: str = "en", prefix: str = "JXE") -> Optional[str]:
+    def major_register(self, release_v: str, access_token: str, open_id: str, name: str, game_version: str, login_url: str, lang: str = "en", prefix: str = "rox") -> Optional[str]:
         base = login_url.rstrip("/")
         url = f"{base}/MajorRegister"
         host_hdr = base.replace("https://", "").replace("http://", "").split("/")[0] or "loginbp.ppmainecoonghj.com"
         field14 = bytes(ord(c) ^ KEYSTREAM[i % 32] for i, c in enumerate(open_id))
-        tag = (prefix or "JXE").strip().rstrip("_")
+        tag = (prefix or "rox").strip().rstrip("_")
         candidates = [name, f"{tag}{''.join(random.choices(string.ascii_uppercase + string.digits, k=5))}", f"FF_{''.join(random.choices(string.ascii_uppercase + string.digits, k=5))}"]
         for cand in candidates:
             fields = {
@@ -547,8 +573,8 @@ class GarenaClient:
                 13: 1,
                 14: field14,
                 15: lang,
-                16: 2,
-                20: game_version,
+                16: 1,
+                20: str(game_version or "1.132.21"),
                 21: 1,
                 22: FIELD_22,
             }
@@ -741,7 +767,7 @@ class AccountGenerator:
     def create_one(
         cls,
         region: str = "BD",
-        prefix: str = "JXE",
+        prefix: str = "rox",
         session: Optional[requests.Session] = None,
         custom_password: Optional[str] = None,
         output_filename: Optional[str] = None,
@@ -992,12 +1018,12 @@ class AccountGenerator:
         cls,
         count: int = 4,
         region: str = "BD",
-        prefix: str = "JXE",
+        prefix: str = "rox",
         active_mode: bool = True,
         callback=None,
     ) -> List[Dict[str, Any]]:
         """
-        Generate multiple accounts concurrently (Default: 4 accounts, JXE prefix, Active mode).
+        Generate multiple accounts concurrently (Default: 4 accounts, rox prefix, Active mode).
         """
         results: List[Dict[str, Any]] = []
         cb_lock = threading.Lock()
@@ -1008,7 +1034,7 @@ class AccountGenerator:
                     callback(msg)
 
         mode_label = "Active" if active_mode else "Non-Active"
-        _emit(f"Initializing JXE {mode_label} Guest Generation ({count} accounts, Region: {region})...")
+        _emit(f"Initializing rox {mode_label} Guest Generation ({count} accounts, Region: {region})...")
 
         def _worker(idx: int) -> Optional[Dict[str, Any]]:
             _emit(f"[Account {idx}/{count}] Generating guest credentials ({prefix}_)...")
@@ -1034,17 +1060,17 @@ class AccountGenerator:
                 except Exception:
                     pass
 
-        _emit(f"Generated {len(results)}/{count} JXE accounts successfully.")
+        _emit(f"Generated {len(results)}/{count} rox accounts successfully.")
         return results
 
 
 if __name__ == "__main__":
     print("=" * 60)
-    print("  JXE BR RANK GLORY — GUEST ACCOUNT GENERATOR")
+    print("  rox BR RANK GLORY — GUEST ACCOUNT GENERATOR")
     print("=" * 60)
     def _print_cb(msg):
         print(f"[*] {msg}")
-    res = AccountGenerator.generate_batch(count=4, region="BD", prefix="JXE", callback=_print_cb)
+    res = AccountGenerator.generate_batch(count=4, region="BD", prefix="rox", callback=_print_cb)
     print(f"\nCompleted! Generated {len(res)} accounts.")
     for r in res:
         print(f"UID: {r['uid']} | Password: {r['password']} | Name: {r['name']}")
